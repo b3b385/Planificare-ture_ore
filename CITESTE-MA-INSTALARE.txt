@@ -1,0 +1,32 @@
+========================================================================
+TURE & ORE — CUM OBȚII FIȘIERUL .APK (ANDROID) ȘI APLICAȚIA DE IPHONE
+========================================================================
+
+METODA 1 — CEL MAI RAPID PENTRU .APK 100% OFFLINE (FĂRĂ SĂ INSTALEZI NIMIC)
+(Compilează automat în cloud pe GitHub în ~2 minute!)
+------------------------------------------------------------------------
+1. Dezarhivează acest ZIP.
+2. Creează un repository gratuit pe https://github.com (ex. "ture-ore")
+   și încarcă toate fișierele din interiorul arhivei (inclusiv folderul
+   ascuns `.github`, `www` și `android-apk`).
+3. Intră în tab-ul "Actions" din GitHub → rulează automat workflow-ul
+   "Build Android APK (Ture & Ore)".
+4. După ~2 minute, apasă pe ultima rulare verde → jos la "Artifacts"
+   descarcă `Ture-Ore-v13-Android-APK` → în interior ai `app-debug.apk`
+   gata de instalat pe orice telefon Android (100% offline, cu export/
+   import backup .json nativ!).
+
+METODA 2 — PENTRU ANDROID (.APK) + IPHONE ÎN 1 MINUT (NETLIFY + PWABUILDER)
+------------------------------------------------------------------------
+1. Intră pe https://app.netlify.com/drop și trage folderul `www`.
+2. Primești un link securizat https://...
+   • iPhone (Safari): deschide linkul → Share (⬆️) → Add to Home Screen.
+   • Android (Chrome): deschide linkul → apasă 📲 → Instalează.
+   • Fișier .APK direct: lipește linkul pe https://www.pwabuilder.com →
+     Start → Package for Stores → Android → Generate Package → descarci .apk!
+
+METODA 3 — LOCAL ÎN ANDROID STUDIO (DACĂ AI PC CU ANDROID STUDIO)
+------------------------------------------------------------------------
+Deschide direct folderul `android-apk` din această arhivă în Android Studio
+și apasă Build → Build Bundle(s) / APK(s) → Build APK(s).
+========================================================================

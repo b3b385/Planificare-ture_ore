@@ -1,0 +1,26 @@
+{
+  "name": "Ture & Ore — Planificator Ture",
+  "short_name": "Ture & Ore",
+  "description": "Planificator ture 12/24–12/48, ore suplimentare, SL 30 zile, FIFO 90 zile, SDSL și concedii",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
+  "lang": "ro",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
